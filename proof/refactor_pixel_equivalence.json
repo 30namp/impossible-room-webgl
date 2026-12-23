@@ -1,0 +1,37 @@
+[
+  {
+    "sample": 2.4,
+    "mean_abs_pixel_diff": 0.0,
+    "max_diff": 0.0
+  },
+  {
+    "sample": 10.5,
+    "mean_abs_pixel_diff": 0.0,
+    "max_diff": 0.0
+  },
+  {
+    "sample": 0.0,
+    "mean_abs_pixel_diff": 0.0,
+    "max_diff": 0.0
+  },
+  {
+    "sample": 5.101,
+    "mean_abs_pixel_diff": 0.0,
+    "max_diff": 0.0
+  },
+  {
+    "sample": 15.9,
+    "mean_abs_pixel_diff": 0.0,
+    "max_diff": 0.0
+  },
+  {
+    "sample": 14.2,
+    "mean_abs_pixel_diff": 0.0,
+    "max_diff": 0.0
+  },
+  {
+    "sample": 5.099,
+    "mean_abs_pixel_diff": 0.0,
+    "max_diff": 0.0
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "test": "crossing continuity",
+    "world_before": 0,
+    "world_after": 1,
+    "mean_rgb_difference": 3.527451774691358,
+    "percent_big_change": 1.6849922839506173
+  },
+  {
+    "test": "portal on/off",
+    "center_rgb_difference": 88.29872549019608,
+    "whole_rgb_difference": 14.749172453703704
+  },
+  {
+    "test": "parallax left and right rendered",
+    "verified": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "webgl2": true,
+  "on_off": true,
+  "forward": {
+    "p": [
+      0,
+      1.68,
+      0.04
+    ],
+    "w": 1
+  },
+  "reverse": {
+    "p": [
+      0,
+      1.68,
+      -0.04
+    ],
+    "w": 0
+  },
+  "blocked": {
+    "p": [
+      1.2,
+      1.68,
+      -0.08
+    ],
+    "w": 0
+  },
+  "keyboard_forward_reverse": true,
+  "page_errors": []
+}
